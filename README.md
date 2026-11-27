@@ -1,4 +1,4 @@
-# Portafolio personal | Jesús A.
+# Portafolioo personal | Jesús A.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -31,7 +31,7 @@ El proyecto no requiere frameworks, gestor de paquetes, base de datos ni proceso
 | Google Fonts | Tipografía Poppins, con fuentes alternativas del sistema. |
 | Git y GitHub | Control de versiones y alojamiento del código. |
 
-## Estructura del proyecto
+## Estructura del proyectoo
 
 ```text
 jesus/
@@ -128,4 +128,4 @@ Actualmente, el repositorio no incluye un archivo de licencia explícita. Consul
 
 ---
 
-Desarrollado en Rota, España.
+Desarrollado en Rota, Espana.
